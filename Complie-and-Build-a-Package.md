@@ -1,3 +1,3 @@
 
 ## Maven
-* Goal: `clean compile assembly:single`
+* setup **Goals** with `clean package` to build a self-executing jar file
